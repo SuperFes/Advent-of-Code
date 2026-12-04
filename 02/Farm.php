@@ -55,3 +55,5 @@ foreach ($Order as $Target) {
 }
 
 printf("Max distance: %u.\n", $MaxMoves);
+
+exit(0);
